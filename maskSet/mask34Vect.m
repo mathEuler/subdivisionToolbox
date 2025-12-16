@@ -1,0 +1,4 @@
+% 计算给定参数的mask向量
+function p = mask34Vect(alpha)
+    p = [alpha/216,alpha/24,(49 + 48*alpha)/10368, (-47 + 24*alpha)/5184, -5/128 + alpha/24,(-595 + 48*alpha)/10368,-665/10368 - alpha/54, -7/128 - alpha/6,-449/10368 - alpha/54,701/10368 - alpha/54,35/128 - alpha/6, (1615 - 64*alpha)/3456,(2261 + 96*alpha)/3456, 105/128 + alpha/4,(1129 + 32*alpha)/1152, (1129 + 32*alpha)/1152,105/128 + alpha/4,(2261 + 96*alpha)/3456,(1615 - 64*alpha)/3456,35/128 - alpha/6,701/10368 - alpha/54,-449/10368 - alpha/54,-7/128 - alpha/6,-665/10368-alpha/54, (-595+48*alpha)/10368,-5/128 + alpha/24,(-47 + 24*alpha)/5184,(49 + 48*alpha)/10368,alpha/24, alpha/216];
+end
